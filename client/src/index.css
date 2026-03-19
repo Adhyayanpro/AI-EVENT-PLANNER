@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sora:wght@500;700&display=swap');
+
+:root {
+  --bg: #efeede;
+  --paper: #f7f6ef;
+  --card: rgba(255, 255, 255, 0.82);
+  --line: rgba(23, 34, 30, 0.14);
+  --line-strong: rgba(23, 34, 30, 0.28);
+  --text: #24302a;
+  --text-strong: #101612;
+  --muted: #56655e;
+  --font-body: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+  --font-heading: 'Sora', 'Segoe UI', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  font-family: var(--font-body);
+  background:
+    radial-gradient(circle at 10% 10%, rgba(253, 230, 167, 0.46) 0, transparent 36%),
+    radial-gradient(circle at 92% 20%, rgba(161, 227, 207, 0.52) 0, transparent 34%),
+    var(--bg);
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  color: var(--text-strong);
+}
